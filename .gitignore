@@ -1,0 +1,38 @@
+--- Datasets ---
+
+Ignore all CSV, XLS, and PDF files (except the report format)
+
+*.csv
+*.xls
+*.xlsx
+*.pdf
+!MINI PROJECT REPORT FORMAT.pdf
+
+--- Saved Models ---
+
+Ignore all saved model files
+
+*.pkl
+*.keras
+*.h5
+
+--- Python & Environment Files ---
+
+Ignore cache and virtual environments
+
+pycache/
+*.venv/
+.venv/
+venv/
+.env
+
+--- Jupyter/Colab Files ---
+
+Ignore the checkpoints folder
+
+.ipynb_checkpoints/
+
+--- OS-specific files ---
+
+.DS_Store
+Thumbs.db
